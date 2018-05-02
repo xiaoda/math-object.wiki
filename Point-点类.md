@@ -28,6 +28,30 @@
 ### Return
 * {Point}
 
+## getMiddlePoint(point)
+根据点获取中点
+### Params
+* {Point | Object | Array} point
+### Return
+* {Point}
+
+## getPointsBesideConnection(point, firstRatio, SecondRatio)
+根据点获取连线两侧的点
+### Params
+* {Point | Object | Array} point
+* {Number} firstRatio
+* {Number} secondRatio
+### Return
+* {Array}
+
+## getPointsBesideMiddlePoint(point, ratio)
+根据点获取中点两侧的点
+### Params
+* {Point | Object | Array} point
+* {Number} ratio
+### Return
+* {Array}
+
 ## getVector(point)
 根据点获取矢量
 ### Params
