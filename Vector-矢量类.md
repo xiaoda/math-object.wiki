@@ -12,6 +12,11 @@
 ### Return
 * {Vector}
 
+## getOppositeVector()
+获取方向相反的矢量
+### Return
+* {Vector}
+
 ## getVerticalVector(axis = 'z', clockwise = true)
 获取平面内垂直的矢量
 ### Params
