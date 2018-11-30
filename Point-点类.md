@@ -5,7 +5,7 @@
 ### Return
 * {Point}
 
-## getDistance(point)
+## getDistanceByPoint(point)
 获取点到点的距离
 ### Params
 * {Point | Object | Array} point
@@ -28,7 +28,7 @@
 ### Return
 * {Point}
 
-## getMiddlePoint(point)
+## getMiddlePointByPoint(point)
 根据点获取中点
 ### Params
 * {Point | Object | Array} point
@@ -52,7 +52,7 @@
 ### Return
 * {Array}
 
-## getVector(point)
+## getVectorByPoint(point)
 根据点获取矢量
 ### Params
 * {Point | Object | Array} point
